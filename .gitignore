@@ -1,0 +1,17 @@
+# Build output
+nvsched/build/
+nvsched/build-guest/
+
+# VM images, pid files and logs (multi-GB; created by scripts/launch_vm.sh)
+vm/
+
+# Kernel header checkouts (fetch with nvsched/scripts/fetch_scx_headers.sh)
+third_party/
+
+# Per-run benchmark directories (timestamped). Their data is consolidated into
+# results/INDEX.md, all_reps.csv, medians.csv and scale.csv by bench/collect_results.py.
+nvsched/bench/results/*/
+
+# Papers (the report lives outside the repo)
+*.tex
+*.pdf
